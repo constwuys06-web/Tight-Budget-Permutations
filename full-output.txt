@@ -1,0 +1,5 @@
+ordered four-column / infeasible 50568 73
+original / punctured / prescribed / blocked 10067 5097 2706 6
+sample [([0, 1], [0, 1]), ([0, 2, 3], [0, 1, 2])] [[(0, 0), (1, 1)], [(0, 1), (2, 2), (3, 0)]]
+damaged witness and repeated entry rejected
+stress n=10000 passed
